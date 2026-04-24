@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estimateur BTP</title>
+    <link rel="stylesheet" href="{% static 'react/app.css' %}">
+</head>
+<body>
+    <div id="root"></div>
+
+    {{ cost_item_count|json_script:"cost-item-count" }}
+    {{ estimate_count|json_script:"estimate-count" }}
+    {{ latest_estimates|json_script:"latest-estimates" }}
+    {{ catalog_preview|json_script:"catalog-preview" }}
+
+    <script src="{% static 'vendor/react.development.js' %}"></script>
+    <script src="{% static 'vendor/react-dom.development.js' %}"></script>
+    <script src="{% static 'vendor/babel.min.js' %}"></script>
+    <script type="text/babel" src="{% static 'react/app.jsx' %}"></script>
+</body>
+</html>

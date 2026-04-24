@@ -1,0 +1,6 @@
+.venv/
+.tmp/
+.inspiration/
+__pycache__/
+*.py[cod]
+staticfiles/
